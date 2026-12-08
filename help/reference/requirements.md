@@ -29,11 +29,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 09ee359440c122702a6ce83708c98af3862c9cc9
 workflow-type: tm+mt
-source-wordcount: 727
+source-wordcount: '727'
 ht-degree: 39%
-
 ---
-
 # Adobe Visitor ID サービスの要件 {#requirements-for-the-experience-cloud-id-service}
 
 この節を確認して、訪問者ID サービスで必要な適切なソリューション、サービス、コードバージョンを使用していることを確認します。
@@ -50,9 +48,9 @@ ht-degree: 39%
 
 非標準または手動の実装の場合は、このガイドの手順に従って訪問者ID サービスを設定する必要があります。 上記の標準実装ガイドラインと同様に、コードの配置と読み込みが不適切な場合、サポートされていない実装が作成されます。
 
-## CX エンタープライズ要件：IMS組織ID {#section-a02f537129a64ffbb690d5738d360c26}
+## CX Enterpriseの要件：IMS組織ID {#section-a02f537129a64ffbb690d5738d360c26}
 
-訪問者ID サービスを使用するには、お客様の会社がCX エンタープライズを有効にし、IMS組織IDを持っている必要があります。 自社のCX Enterpriseのステータスが不明で、IMS組織IDを見つける必要がある場合は、次のリストを確認してください。
+訪問者ID サービスを使用するには、会社がCX Enterpriseに対して有効になっており、IMS組織IDを持っている必要があります。 自社のCX Enterprise ステータスが不明で、IMS組織IDを見つける必要がある場合は、次のリストを参照してください。
 
 >[!IMPORTANT]
 >
@@ -61,22 +59,22 @@ ht-degree: 39%
 <table id="table_6C74B676EB094C568D2439FDCC9A7830"> 
  <thead> 
   <tr> 
-   <th colname="col1" class="entry"> CX エンタープライズステータス </th> 
+   <th colname="col1" class="entry"> CX Enterprise ステータス </th> 
    <th colname="col2" class="entry"> 説明 </th> 
   </tr> 
  </thead>
  <tbody> 
   <tr> 
    <td colname="col1"> <p> <b>有効</b> </p> </td> 
-   <td colname="col2"> <p>会社がCX Enterpriseに対して有効になっていても、IMS組織IDがない場合は、<a href="https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/organizations.html?lang=ja" format="https" scope="external">組織ID</a>を参照してください（セクション <i>組織IDを検索</i>までスクロールします）。 </p> </td> 
+   <td colname="col2"> <p>会社がCX Enterpriseに対して有効になっていても、IMS組織IDがない場合は、<a href="https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/organizations.html?lang=ja" format="https" scope="external">組織ID</a>を参照してください（<i>組織IDを検索</i>のセクションまでスクロールダウンします）。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p> <b>不明</b> </p> </td> 
-   <td colname="col2"> <p> 自社のCX Enterprise ステータスがわからない場合は、自社のメンバーがAdobe IDを使用して<a href="https://experiencecloud.adobe.com" format="https" scope="external"> marketing.adobe.com</a>でログインできるかどうかを、Adobe アカウントを管理している人に尋ねます。 可能な場合は、有効になり、管理者はIMS組織IDを表示できます。 IMS組織IDを見つけるには、<a href="https://experienceleague.adobe.com/docs/core-services/interface/experience-cloud.html?lang=ja" format="https" scope="external"> CX Enterprise Administration</a>の「管理ページ」の節を参照してください。 </p> </td> 
+   <td colname="col2"> <p> 会社のCX Enterprise ステータスがわからない場合は、会社のメンバーがAdobeを使用して<a href="https://experiencecloud.adobe.com" format="https" scope="external"> marketing.adobe.com</a>でログインできるかどうかを、会社のAdobe ID アカウントを管理している人に尋ねます。 可能な場合は、有効になり、管理者はIMS組織IDを表示できます。 IMS組織IDを検索するには、<a href="https://experienceleague.adobe.com/docs/core-services/interface/experience-cloud.html?lang=ja" format="https" scope="external"> CX Enterprise Administration</a>の「管理ページ」の節を参照してください。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p> <b>無効</b> </p> </td> 
-   <td colname="col2"> <p> お客様の会社がCX Enterpriseに対して有効になっていない場合は、「<a href="https://experienceleague.adobe.com/docs/core-services/interface/about-core-services/core-services.html?lang=ja" format="https" scope="external"> Core Services - Enabling Your Solutions</a>」を参照して開始してください。 </p> </td> 
+   <td colname="col2"> <p> 会社がCX Enterpriseに対して有効になっていない場合は、「<a href="https://experienceleague.adobe.com/docs/core-services/interface/about-core-services/core-services.html?lang=ja" format="https" scope="external"> コアサービス – ソリューションの有効化</a>」を参照して開始してください。 </p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -98,7 +96,7 @@ ht-degree: 39%
 <table id="table_8E773F76DBCB4797A0C117080CA8707C"> 
  <thead> 
   <tr> 
-   <th colname="col1" class="entry"> CX エンタープライズソリューション </th> 
+   <th colname="col1" class="entry"> CX Enterprise ソリューション </th> 
    <th colname="col3" class="entry"> コードライブラリ </th> 
    <th colname="col4" class="entry"> バージョンの要件 </th> 
   </tr> 
